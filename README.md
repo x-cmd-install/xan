@@ -14,14 +14,14 @@ x install xan
 
 ## Code insight
 
-Total: **66,828** lines of code across **194** files in the top 5 languages.
+Total: **65,754** lines of code across **193** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 64,324 | 1,067 | 9,903 | 179 |
+| Rust | 63,249 | 1,065 | 9,886 | 178 |
 | Json | 1,825 | 0 | 0 | 5 |
 | Sh | 340 | 44 | 122 | 6 |
-| Toml | 152 | 2 | 8 | 3 |
+| Toml | 153 | 2 | 8 | 3 |
 | Pest | 139 | 12 | 23 | 1 |
 
 ## Source
@@ -32,27 +32,27 @@ Total: **66,828** lines of code across **194** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.62.0-rc.2` (2026-09-11)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-01
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 4,568 · **Forks**: 94 · **Open issues**: 1,166 · **Contributors**: 68
+- **Stars**: 4,568 · **Forks**: 94 · **Open issues**: 1,172 · **Contributors**: 68
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 77 · **Open PRs**: 5 · **Closed issues**: 1035 · **Open issues**: 131 · **Commits**: 3519
+- **Releases**: 42 · **Merged PRs**: 78 · **Open PRs**: 4 · **Closed issues**: 1043 · **Open issues**: 129 · **Commits**: 3528
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 2 | 19 | 19 | 79 |
-| last60d | 2026-10-01 | 2 | 12 | 3 | 32 | 29 | 120 |
-| 90d | 2026-09-01 | 3 | 15 | 5 | 54 | 34 | 159 |
-| last180d | 2026-06-03 | 7 | 17 | 5 | 93 | 56 | 271 |
-| 360d | 2025-12-05 | 12 | 24 | 5 | 257 | 93 | 830 |
-| last720d | 2024-12-10 | 42 | 50 | 5 | 667 | 121 | 1806 |
+| 30d | 2026-11-01 | 0 | 2 | 1 | 26 | 18 | 88 |
+| last60d | 2026-10-02 | 2 | 13 | 2 | 39 | 28 | 129 |
+| 90d | 2026-09-02 | 3 | 16 | 3 | 60 | 31 | 168 |
+| last180d | 2026-06-04 | 7 | 17 | 4 | 99 | 55 | 280 |
+| 360d | 2025-12-06 | 12 | 25 | 4 | 265 | 91 | 839 |
+| last720d | 2024-12-11 | 42 | 51 | 4 | 675 | 119 | 1813 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for xan lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:19:01Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:48:09Z._
