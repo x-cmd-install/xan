@@ -14,11 +14,11 @@ x install xan
 
 ## Code insight
 
-Total: **65,805** lines of code across **194** files in the top 5 languages.
+Total: **65,825** lines of code across **194** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 63,300 | 1,065 | 9,892 | 179 |
+| Rust | 63,320 | 1,065 | 9,896 | 179 |
 | Json | 1,825 | 0 | 0 | 5 |
 | Sh | 340 | 44 | 122 | 6 |
 | Toml | 153 | 2 | 8 | 3 |
@@ -32,27 +32,27 @@ Total: **65,805** lines of code across **194** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.62.0-rc.2` (2026-09-11)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 4,584 · **Forks**: 96 · **Open issues**: 1,177 · **Contributors**: 69
+- **Stars**: 4,589 · **Forks**: 96 · **Open issues**: 1,178 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 79 · **Open PRs**: 4 · **Closed issues**: 1047 · **Open issues**: 130 · **Commits**: 3533
+- **Releases**: 42 · **Merged PRs**: 79 · **Open PRs**: 4 · **Closed issues**: 1048 · **Open issues**: 130 · **Commits**: 3534
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 2 | 1 | 25 | 13 | 61 |
-| last60d | 2026-10-12 | 0 | 5 | 2 | 39 | 28 | 126 |
-| 90d | 2026-09-12 | 2 | 17 | 3 | 56 | 30 | 169 |
-| last180d | 2026-06-14 | 7 | 18 | 4 | 92 | 45 | 239 |
-| 360d | 2025-12-16 | 12 | 26 | 4 | 264 | 92 | 844 |
-| last720d | 2024-12-21 | 42 | 52 | 4 | 674 | 120 | 1808 |
+| 30d | 2026-11-12 | 0 | 2 | 1 | 26 | 11 | 62 |
+| last60d | 2026-10-13 | 0 | 5 | 2 | 40 | 28 | 127 |
+| 90d | 2026-09-13 | 2 | 17 | 3 | 57 | 30 | 170 |
+| last180d | 2026-06-15 | 7 | 18 | 4 | 89 | 45 | 240 |
+| 360d | 2025-12-17 | 12 | 26 | 4 | 264 | 92 | 845 |
+| last720d | 2024-12-22 | 42 | 52 | 4 | 674 | 120 | 1809 |
 
 ## Release assets
 
@@ -71,16 +71,6 @@ Total: **65,805** lines of code across **194** files in the top 5 languages.
 | [xan-x86_64-unknown-linux-musl.sha256](https://github.com/medialab/xan/releases/download/0.61.0/xan-x86_64-unknown-linux-musl.sha256) | 103 B | `native/linux/x64/musl` |
 | [xan-x86_64-unknown-linux-musl.tar.gz](https://github.com/medialab/xan/releases/download/0.61.0/xan-x86_64-unknown-linux-musl.tar.gz) | 7.0 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **30** distros on [repology.org](https://repology.org/project/xan). **16** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.61.0` | ✅ latest |
-| Homebrew | `0.61.0` | ✅ latest |
-| Nix unstable | `0.61.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for xan lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `xan` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +80,4 @@ Install metadata for xan lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:03:04Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:22:02Z._
