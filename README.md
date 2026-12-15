@@ -37,22 +37,22 @@ Total: **65,825** lines of code across **194** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,588 · **Forks**: 96 · **Open issues**: 1,178 · **Contributors**: 69
+- **Stars**: 4,589 · **Forks**: 97 · **Open issues**: 1,180 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 79 · **Open PRs**: 4 · **Closed issues**: 1048 · **Open issues**: 130 · **Commits**: 3534
+- **Releases**: 42 · **Merged PRs**: 79 · **Open PRs**: 5 · **Closed issues**: 1049 · **Open issues**: 131 · **Commits**: 3534
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 1 | 1 | 26 | 11 | 42 |
-| last60d | 2026-10-15 | 0 | 4 | 2 | 38 | 27 | 106 |
-| 90d | 2026-09-15 | 2 | 16 | 3 | 56 | 30 | 152 |
-| last180d | 2026-06-17 | 6 | 18 | 4 | 88 | 44 | 217 |
-| 360d | 2025-12-19 | 12 | 26 | 4 | 262 | 92 | 834 |
-| last720d | 2024-12-24 | 42 | 52 | 4 | 674 | 120 | 1809 |
+| 30d | 2026-11-15 | 0 | 1 | 2 | 25 | 12 | 42 |
+| last60d | 2026-10-16 | 0 | 4 | 3 | 39 | 25 | 106 |
+| 90d | 2026-09-16 | 2 | 16 | 4 | 57 | 31 | 152 |
+| last180d | 2026-06-18 | 5 | 18 | 5 | 88 | 45 | 217 |
+| 360d | 2025-12-20 | 12 | 26 | 5 | 263 | 93 | 834 |
+| last720d | 2024-12-25 | 42 | 52 | 5 | 675 | 121 | 1809 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for xan lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:30:43Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:33:16Z._
