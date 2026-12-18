@@ -18,7 +18,7 @@ Total: **67,380** lines of code across **199** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 64,873 | 1,140 | 10,138 | 184 |
+| Rust | 64,873 | 1,140 | 10,141 | 184 |
 | Json | 1,825 | 0 | 0 | 5 |
 | Sh | 340 | 44 | 122 | 6 |
 | Toml | 155 | 2 | 8 | 3 |
@@ -32,27 +32,27 @@ Total: **67,380** lines of code across **199** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.62.0-rc.2` (2026-09-11)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 4,589 · **Forks**: 98 · **Open issues**: 1,180 · **Contributors**: 69
+- **Stars**: 4,588 · **Forks**: 99 · **Open issues**: 1,181 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 81 · **Open PRs**: 3 · **Closed issues**: 1050 · **Open issues**: 130 · **Commits**: 3537
+- **Releases**: 42 · **Merged PRs**: 82 · **Open PRs**: 3 · **Closed issues**: 1051 · **Open issues**: 130 · **Commits**: 3541
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 2 | 1 | 26 | 10 | 45 |
-| last60d | 2026-10-17 | 0 | 6 | 1 | 40 | 24 | 109 |
-| 90d | 2026-09-17 | 2 | 18 | 2 | 57 | 30 | 155 |
-| last180d | 2026-06-19 | 5 | 20 | 3 | 89 | 43 | 220 |
-| 360d | 2025-12-21 | 12 | 28 | 3 | 264 | 92 | 837 |
-| last720d | 2024-12-26 | 42 | 54 | 3 | 676 | 120 | 1812 |
+| 30d | 2026-11-18 | 0 | 3 | 1 | 27 | 10 | 49 |
+| last60d | 2026-10-19 | 0 | 7 | 1 | 40 | 23 | 113 |
+| 90d | 2026-09-19 | 2 | 19 | 2 | 55 | 30 | 159 |
+| last180d | 2026-06-21 | 5 | 21 | 3 | 90 | 42 | 224 |
+| 360d | 2025-12-23 | 12 | 29 | 3 | 265 | 92 | 841 |
+| last720d | 2024-12-28 | 42 | 55 | 3 | 677 | 120 | 1816 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for xan lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:36:05Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:20:00Z._
