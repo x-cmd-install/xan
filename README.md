@@ -14,11 +14,11 @@ x install xan
 
 ## Code insight
 
-Total: **67,380** lines of code across **199** files in the top 5 languages.
+Total: **67,398** lines of code across **199** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 64,873 | 1,140 | 10,141 | 184 |
+| Rust | 64,891 | 1,134 | 10,138 | 184 |
 | Json | 1,825 | 0 | 0 | 5 |
 | Sh | 340 | 44 | 122 | 6 |
 | Toml | 155 | 2 | 8 | 3 |
@@ -32,27 +32,27 @@ Total: **67,380** lines of code across **199** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.62.0-rc.2` (2026-09-11)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 4,588 · **Forks**: 99 · **Open issues**: 1,181 · **Contributors**: 69
+- **Stars**: 4,588 · **Forks**: 99 · **Open issues**: 1,187 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 82 · **Open PRs**: 3 · **Closed issues**: 1051 · **Open issues**: 130 · **Commits**: 3541
+- **Releases**: 42 · **Merged PRs**: 83 · **Open PRs**: 3 · **Closed issues**: 1053 · **Open issues**: 134 · **Commits**: 3550
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 3 | 1 | 27 | 10 | 49 |
-| last60d | 2026-10-19 | 0 | 7 | 1 | 40 | 23 | 113 |
-| 90d | 2026-09-19 | 2 | 19 | 2 | 55 | 30 | 159 |
-| last180d | 2026-06-21 | 5 | 21 | 3 | 90 | 42 | 224 |
-| 360d | 2025-12-23 | 12 | 29 | 3 | 265 | 92 | 841 |
-| last720d | 2024-12-28 | 42 | 55 | 3 | 677 | 120 | 1816 |
+| 30d | 2026-11-19 | 0 | 4 | 1 | 28 | 14 | 58 |
+| last60d | 2026-10-20 | 0 | 8 | 1 | 40 | 27 | 122 |
+| 90d | 2026-09-20 | 2 | 20 | 2 | 57 | 34 | 168 |
+| last180d | 2026-06-22 | 5 | 22 | 3 | 92 | 46 | 233 |
+| 360d | 2025-12-24 | 12 | 30 | 3 | 267 | 96 | 850 |
+| last720d | 2024-12-29 | 42 | 56 | 3 | 679 | 124 | 1825 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for xan lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:20:00Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:09:32Z._
