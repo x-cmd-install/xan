@@ -15,7 +15,7 @@
   binname: xan
   visiblename: textproc/xan
   version: 0.61.0
-  origversion: 0.61.0_1
+  origversion: 0.61.0_2
   status: newest
   summary: CSV magician
   maintainers:
@@ -124,6 +124,18 @@
     - '|| ( MIT Unlicense ) Apache-2.0 BSD-2 BSD Boost-1.0 CC0-1.0 GPL-2+ ISC MIT MPL-2.0 Unicode-3.0 Unlicense ZLIB'
   categories:
     - app-text
+- repo: pkgsrc_2026_3
+  srcname: textproc/xan
+  binname: xan
+  visiblename: textproc/xan
+  version: 0.60.0
+  origversion: null
+  status: outdated
+  summary: CSV handling tool
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - textproc
 - repo: liguros_stable
   srcname: app-text/xan
   visiblename: app-text/xan
@@ -299,18 +311,6 @@
   binname: xan
   visiblename: textproc/xan
   version: 0.58.0
-  origversion: null
-  status: outdated
-  summary: CSV handling tool
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - textproc
-- repo: pkgsrc_2026_3
-  srcname: textproc/xan
-  binname: xan
-  visiblename: textproc/xan
-  version: 0.60.0
   origversion: null
   status: outdated
   summary: CSV handling tool
