@@ -37,22 +37,22 @@ Total: **67,398** lines of code across **199** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,596 · **Forks**: 99 · **Open issues**: 1,189 · **Contributors**: 69
+- **Stars**: 4,597 · **Forks**: 100 · **Open issues**: 1,190 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 83 · **Open PRs**: 4 · **Closed issues**: 1054 · **Open issues**: 135 · **Commits**: 3550
+- **Releases**: 42 · **Merged PRs**: 83 · **Open PRs**: 4 · **Closed issues**: 1054 · **Open issues**: 136 · **Commits**: 3550
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 3 | 2 | 21 | 11 | 45 |
-| last60d | 2026-10-27 | 0 | 8 | 2 | 37 | 24 | 121 |
-| 90d | 2026-09-27 | 2 | 19 | 3 | 54 | 34 | 161 |
-| last180d | 2026-06-29 | 4 | 22 | 4 | 88 | 47 | 232 |
-| 360d | 2025-12-31 | 12 | 30 | 4 | 268 | 96 | 850 |
-| last720d | 2025-01-05 | 42 | 56 | 4 | 680 | 125 | 1825 |
+| 30d | 2026-11-27 | 0 | 3 | 2 | 17 | 12 | 19 |
+| last60d | 2026-10-28 | 0 | 7 | 2 | 37 | 25 | 118 |
+| 90d | 2026-09-28 | 2 | 19 | 3 | 52 | 35 | 157 |
+| last180d | 2026-06-30 | 4 | 22 | 4 | 88 | 48 | 212 |
+| 360d | 2026-01-01 | 12 | 30 | 4 | 268 | 97 | 850 |
+| last720d | 2025-01-06 | 42 | 55 | 4 | 679 | 126 | 1825 |
 
 ## Release assets
 
@@ -71,6 +71,16 @@ Total: **67,398** lines of code across **199** files in the top 5 languages.
 | [xan-x86_64-unknown-linux-musl.sha256](https://github.com/medialab/xan/releases/download/0.61.0/xan-x86_64-unknown-linux-musl.sha256) | 103 B | `native/linux/x64/musl` |
 | [xan-x86_64-unknown-linux-musl.tar.gz](https://github.com/medialab/xan/releases/download/0.61.0/xan-x86_64-unknown-linux-musl.tar.gz) | 7.0 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **30** distros on [repology.org](https://repology.org/project/xan). **16** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.61.0` | ✅ latest |
+| Homebrew | `0.61.0` | ✅ latest |
+| Nix unstable | `0.61.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for xan lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `xan` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -80,4 +90,4 @@ Install metadata for xan lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:53:41Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:42:43Z._
