@@ -47,12 +47,12 @@ Total: **67,398** lines of code across **199** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 3 | 9 | 15 | 24 | 19 |
-| last60d | 2026-10-29 | 0 | 7 | 9 | 37 | 37 | 118 |
-| 90d | 2026-09-29 | 2 | 18 | 10 | 51 | 47 | 157 |
-| last180d | 2026-07-01 | 4 | 22 | 11 | 84 | 60 | 212 |
-| 360d | 2026-01-02 | 12 | 30 | 11 | 268 | 109 | 850 |
-| last720d | 2025-01-07 | 42 | 55 | 11 | 675 | 136 | 1825 |
+| 30d | 2026-11-29 | 0 | 3 | 9 | 12 | 24 | 19 |
+| last60d | 2026-10-30 | 0 | 6 | 9 | 37 | 37 | 118 |
+| 90d | 2026-09-30 | 2 | 18 | 10 | 50 | 47 | 157 |
+| last180d | 2026-07-02 | 4 | 22 | 11 | 83 | 59 | 212 |
+| 360d | 2026-01-03 | 12 | 30 | 11 | 268 | 109 | 850 |
+| last720d | 2025-01-08 | 42 | 55 | 11 | 673 | 136 | 1811 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for xan lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:27:23Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:10:04Z._
